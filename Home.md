@@ -3,7 +3,7 @@ Welcome to the Layer Sustainability Analysis wiki!
 ## Overview
 Sustainability and vulnerability in different domains have many definitions. In our case, the focus is on certain vulnerabilities that fool deep learning models in the feed-forward propagation approach. One main concentration is therefore on the analysis of forwarding vulnerability effects of deep neural networks in the adversarial domain. Analyzing the vulnerabilities of deep neural networks helps better understand different behaviors in dealing with input perturbations in order to attain more robust and sustainable models.
 
-![image info](./../imgs/LSA-proper-mini.gif)
+![image info](https://github.com/khalooei/LSA/blob/main/imgs/LSA-proper-mini.gif)
 
 
 
